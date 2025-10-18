@@ -1,0 +1,1 @@
+{"type":"binop","op":"+","left":{"type":"ident","name":"y"},"right":{"type":"number","value":5}}
